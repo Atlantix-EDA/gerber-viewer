@@ -23,7 +23,7 @@ impl Winding {
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub(crate) enum Exposure {
+pub enum Exposure {
     CutOut,
     Add,
 }

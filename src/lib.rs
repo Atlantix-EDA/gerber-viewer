@@ -25,6 +25,7 @@ pub use gerber_parser;
 #[cfg(feature = "types")]
 pub use gerber_types;
 pub use layer::*;
+pub use types::Exposure;
 #[cfg(feature = "egui")]
 pub use renderer::*;
 pub use spacial::*;
